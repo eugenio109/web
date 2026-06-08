@@ -1,0 +1,38 @@
+body{
+font-family: Verdana;
+background:url('../imagen/fondoverde.jpeg');
+background-repeat:repeat;
+
+.enlace1{
+background: limegreen;
+width:10%;
+margin:20px 80px;
+padding: 10px 20px;
+border-radius: 40px;
+}
+
+.enlace2{
+background: limegreen;
+width:10%;
+margin:20px 80px;
+padding: 10px 20px;
+border-radius: 40px;
+}
+
+.contenedor{
+background: indigo;
+width: 80%;
+margin: auto;
+}
+
+header{
+height:300px;
+background-image: url("../imagen/ben.jpeg");
+background-position: center;
+background-size: cover;
+}
+
+main{
+background: white;
+padding: 20px 30px;
+}
